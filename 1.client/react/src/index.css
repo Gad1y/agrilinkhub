@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+.input-field {
+	width: 100%;
+	border: 1px solid rgb(203 213 225);
+	border-radius: 0.75rem;
+	background: rgb(248 250 252);
+	padding: 0.75rem 0.875rem;
+	color: rgb(15 23 42);
+	outline: none;
+}
+
+.input-field:focus {
+	border-color: rgb(5 150 105);
+	background: white;
+	box-shadow: 0 0 0 3px rgb(209 250 229);
+}
